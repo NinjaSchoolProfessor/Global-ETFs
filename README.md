@@ -8,7 +8,7 @@
 
 **Top 15 Performers (South Korea through UAE)**
 
-*Data as of December 31, 2025 | 2025 performance figures and image [Charlie Bilello at Creative Planning](https://www.youtube.com/@creativeplanning) with additional insight from Claude Opus 4.6*
+*Data as of December 31, 2025 | 2025 performance figures and image [Charlie Bilello at Creative Planning](https://www.youtube.com/@creativeplanning) with additional insight from Claude Opus 4.5*
 
 ---
 
