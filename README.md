@@ -43,7 +43,7 @@
 
 ## Executive Summary
 
-The top-performing global equity ETFs of 2025 shared common themes: AI-driven semiconductor demand (EWY +95.4%), precious metals rally (EZA +75.2%), European banking resurgence (EWP +78%, EPOL +77.4%, GREK +76.1%), and critical minerals exposure (EPU +86.8%). Looking ahead to 2026, the memory chip supercycle, copper supply deficits, and emerging market upgrades (Vietnam FTSE inclusion, Greece DM consideration) provide tailwinds, while ECB rate cuts will pressure European bank margins.
+The top-performing global equity ETFs of 2025 shared common themes: AI-driven semiconductor demand (South Korea, $EWY +95.4%), precious metals rally (South Africa, $EZA +75.2%), European banking resurgence (Spain, $EWP +78.0%; Poland, $EPOL +77.4%; Greece, $GREK +76.1%), and critical minerals exposure (Peru, $EPU +86.8%). Looking ahead to 2026, the memory chip supercycle, copper supply deficits, and emerging market upgrades (Vietnam, $VNM FTSE inclusion; Greece, $GREK DM consideration) provide tailwinds, while ECB rate cuts will pressure European bank margins.
 
 [⬆️ Back to top](#toc)
 
